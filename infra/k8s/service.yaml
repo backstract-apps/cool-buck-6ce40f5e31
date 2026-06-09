@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cool-buck-6ce40f5e31-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: cool-buck-6ce40f5e31
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
